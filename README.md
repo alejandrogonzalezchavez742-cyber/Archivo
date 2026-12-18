@@ -15,7 +15,24 @@
   <img alt="Plataforma" src="https://img.shields.io/badge/Windows-app%20de%20escritorio-22A05A?logo=windows&logoColor=white">
 </p>
 
+<p align="center">
+  <a href="https://github.com/alejandrogonzalezchavez742-cyber/Archivo/releases/latest/download/archivo-1.0-windows.zip">
+    <img alt="Descargar para Windows" src="https://img.shields.io/badge/Descargar-Windows%20(.exe)-22A05A?style=for-the-badge&logo=windows&logoColor=white">
+  </a>
+</p>
+
 ---
+
+## Descargar
+
+1. Descarga **[archivo-1.0-windows.zip](https://github.com/alejandrogonzalezchavez742-cyber/Archivo/releases/latest/download/archivo-1.0-windows.zip)** (≈ 50 MB) desde [Releases](https://github.com/alejandrogonzalezchavez742-cyber/Archivo/releases).
+2. Descomprímelo donde quieras.
+3. Abre la carpeta `archivo` y ejecuta **`archivo.exe`**.
+
+No necesitas instalar Java: la app trae el suyo. Requiere Windows 10/11 de 64 bits.
+
+> Mantén juntos `archivo.exe` y las carpetas `app` y `runtime`; el .exe no funciona solo.
+> Si Windows SmartScreen muestra un aviso, elige *Más información → Ejecutar de todas formas* (la app no está firmada).
 
 ## Capturas
 
