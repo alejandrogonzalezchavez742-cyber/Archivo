@@ -1,0 +1,11 @@
+# Maven / NetBeans
+target/
+nbproject/private/
+nbactions*.xml
+nb-configuration.xml
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
